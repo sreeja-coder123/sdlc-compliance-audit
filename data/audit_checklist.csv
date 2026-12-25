@@ -1,0 +1,21 @@
+id,phase,check,result,severity,owner,due_date,finding_status
+1,Requirements,Requirements document exists,Yes,,,,
+2,Requirements,Requirements are reviewed and signed off,No,High,Business Analyst,2027-01-09,Open
+3,Requirements,Each requirement has a unique ID,Yes,,,,
+4,Requirements,Requirement changes are logged,Partial,Medium,Business Analyst,2027-01-16,Closed
+5,Design,Design document exists,Yes,,,,
+6,Design,Design is peer reviewed,No,Medium,Tech Lead,2027-01-16,Open
+7,Design,Database design is documented,Yes,,,,
+8,Design,Design traces to requirement IDs,No,High,Tech Lead,2027-01-09,Open
+9,Development,Code is kept in version control,Yes,,,,
+10,Development,Coding standard is defined,Partial,Low,Developer,2027-01-23,Closed
+11,Development,Code is peer reviewed before merge,No,High,Developer,2027-01-09,Open
+12,Development,Commit messages are meaningful,Yes,,,,
+13,Testing,Test cases are written,Yes,,,,
+14,Testing,Test cases trace to requirement IDs,Partial,High,Tester,2027-01-09,Open
+15,Testing,Defects are logged with severity,Yes,,,,
+16,Testing,Fixed defects are retested,Yes,,,,
+17,Release,Release notes are prepared,No,Low,Project Manager,2027-01-23,Closed
+18,Release,User guide or README is updated,Yes,,,,
+19,Release,Release approval is recorded,No,Medium,Project Manager,2027-01-16,Open
+20,Release,Lessons learned are captured,Partial,Low,Project Manager,2027-01-23,Open
