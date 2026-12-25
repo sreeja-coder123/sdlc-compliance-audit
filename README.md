@@ -25,7 +25,3 @@ Overall compliance 60%, 10 findings, 7 open. Release is the weakest phase (37.5%
 - **Waterfall:** phases run one after another. **Scrum:** work is delivered in short sprints.
 - **SEPG:** the group that maintains and improves the organisation's processes.
 
-## Likely interview questions
-- *Why is Partial counted as half?* It is a simple scoring choice made for this project.
-- *What would you fix first?* Open High findings, such as missing peer review before merge.
-- *Is this real company data?* No, it is simulated to practise the audit method.
